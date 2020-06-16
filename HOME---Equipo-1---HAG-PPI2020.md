@@ -1,0 +1,11 @@
+# Wiki del equipo 1
+
+Actividades del tablero en Github 
+
+* Definir título del proyecto
+* Realizar diagrama de espina de pescado
+* Declarar la situación del problema
+* Identificar y describir interesados
+* Hacer tablero de visión del producto
+* Realizar validación con al menos 5 usuarios
+* Presentar el pitch del proyecto
