@@ -1,2 +1,2 @@
 
-[INTERESADOS EN EL PROYECTO](https://github.com/MichaelJR32/equipo1_ha_ppi2020/issues/7#issuecomment-640297678)
+https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/tablero%20de%20interesados.png
