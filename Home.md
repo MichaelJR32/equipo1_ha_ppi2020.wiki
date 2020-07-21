@@ -9,3 +9,7 @@ Las actividades del tablero en Github
 * Hacer tablero de visión del producto
 * Realizar validación con al menos 5 usuarios
 * Presentar el pitch del proyecto
+* Realizar historias de usuarios y criterios de aceptación 
+* Hacer mapa de historia de usuarios
+* Realizar prototipo de baja fidelidad
+* Realizar validaciones con 5 usuarios 
