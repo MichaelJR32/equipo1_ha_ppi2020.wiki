@@ -13,3 +13,4 @@ Las actividades del tablero en Github
 * Hacer mapa de historia de usuarios
 * Realizar prototipo de baja fidelidad
 * Realizar validaciones con 5 usuarios 
+* Alcance
