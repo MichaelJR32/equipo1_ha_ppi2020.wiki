@@ -1,1 +1,1 @@
-[PROTOTIPO EN MARVEL APP](https://marvelapp.com/prototype/8h06i23)
+[PROTOTIPO EN MARVEL APP](https://marvelapp.com/prototype/4j9584c/screen/71452774)
