@@ -1,1 +1,1 @@
-![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/2020-07-28%20(6).png?raw=true)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/mapadeusuarios2.png?raw=true)
