@@ -1,3 +1,3 @@
-![](file:///C:/Users/kevin%20Acevedo/Downloads/BACK 1.jpg)
-![](file:///C:/Users/kevin%20Acevedo/Downloads/BACK 2.jpg)
-![](file:///C:/Users/kevin%20Acevedo/Downloads/BACK 3.jpg)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/BACK%202.jpg)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/M2.jpg)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/5bf0cba5-225b-425d-8dd2-953ed4221ce8.jpg)
