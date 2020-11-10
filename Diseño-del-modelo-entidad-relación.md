@@ -1,1 +1,1 @@
-![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/Untitled%20Diagram%20(1).png?raw=true)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/ENTIDAD%20RELACION%20EL%20MAS%20NUEVO.png?raw=true)
