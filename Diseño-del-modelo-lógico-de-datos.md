@@ -1,1 +1,1 @@
-![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/2020-11-09%20(9).png?raw=true)
+https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/imagen%201.jpeg?raw=true
