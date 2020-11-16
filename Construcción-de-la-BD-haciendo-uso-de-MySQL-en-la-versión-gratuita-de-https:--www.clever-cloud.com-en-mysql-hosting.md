@@ -1,3 +1,3 @@
 [BASE DE DATOS](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/bnbibuckuaz4sr9y0biy.sql)
 
-![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/jeison.jpg?raw=true)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/perdido.jpg?raw=true)
