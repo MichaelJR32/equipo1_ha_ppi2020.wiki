@@ -1,1 +1,1 @@
-![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/MODELO%20LOGICO.jpg?raw=true)
+![](https://github.com/MichaelJR32/equipo1_ha_ppi2020/blob/master/Untitled%20Diagram.png?raw=true)
